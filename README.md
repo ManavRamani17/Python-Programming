@@ -1,1 +1,1 @@
-Python Labs
+Python Programming Labs
